@@ -1,0 +1,38 @@
+# Environment varia**es and secrets
+.env
+.env.*
+!.env.**ample
+
+# Python
+__pycache__/
+*.py**od]
+*.pyo
+*.pyd
+
+# Virtual enviro**ents
+venv/
+.venv/
+env/
+
+# VS Code**vscode/
+
+# Jupyter
+.ipynb_checkpo**ts/
+
+# Testing and cache
+.pytest_**che/
+.mypy_cache/
+.cache/
+
+# Loca**databases and vector stores
+chrom**db/
+chroma/
+vector_store/
+faiss_i**ex/
+
+# Logs
+*.log
+
+# OS files
+.DS**tore
+Thumbs.db
