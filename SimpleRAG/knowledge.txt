@@ -7,3 +7,5 @@ RAG combines information retrieval with a Large Language Model.
 Python is commonly used for AI, machine learning, and automation.
 
 LangChain is a framework for building LLM-powered applications.
+
+Nitin is good boy, he is learning AI Engineer
