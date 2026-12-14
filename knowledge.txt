@@ -1,0 +1,9 @@
+AutomationEdge is an RPA platform used to automate business processes.
+
+RAG stands for Retrieval-Augmented Generation.
+
+RAG combines information retrieval with a Large Language Model.
+
+Python is commonly used for AI, machine learning, and automation.
+
+LangChain is a framework for building LLM-powered applications.
